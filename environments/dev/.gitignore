@@ -1,0 +1,10 @@
+@"
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+.env
+.env.*
+!.env.example
+"@ | Set-Content .gitignore
