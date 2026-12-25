@@ -27,3 +27,11 @@ data "azurerm_subnet" "nic_subnet" {
 
   depends_on = [module.subnet]
 }
+data "azurerm_public_ip" "nic_pip" {
+  for_each = var.nics
+
+  name                = each.value.public_ip_name
+  resource_group_name = each.value.resource_group_name
+
+  depends_on = [module.pip]
+}
