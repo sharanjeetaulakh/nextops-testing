@@ -1,19 +1,7 @@
-# Terraform
-**/.terraform/*
+.terraform/
 *.tfstate
 *.tfstate.*
+*.tfvars
+*.tfvars.json
 *.tfplan
 crash.log
-
-# Sensitive variables
-*.tfvars
-!*.example.tfvars
-
-# IDE
-.vscode/
-.idea/
-
-# OS
-.DS_Store
-Thumbs.db
-**/.terraform/
