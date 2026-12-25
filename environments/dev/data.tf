@@ -33,5 +33,5 @@ data "azurerm_public_ip" "nic_pip" {
   name                = each.value.public_ip_name
   resource_group_name = each.value.resource_group_name
 
-  depends_on = [module.pip]
+  depends_on = [module.public_ip]
 }

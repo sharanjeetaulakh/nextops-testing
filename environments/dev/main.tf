@@ -156,3 +156,7 @@ resource "azurerm_network_security_rule" "vm_ports" {
 
   depends_on = [module.nsg]
 }
+module "postgresql" {
+  source = "git::https://github.com/sharanjeetaulakh/terraform-azure-postgresql-flexible-server.git"
+  pgsql = var.pgsql
+}
