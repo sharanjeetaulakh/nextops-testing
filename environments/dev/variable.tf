@@ -39,7 +39,7 @@ variable "nics" {
 }
 
 variable "pgsql" {
-  type = any
+  type      = any
   sensitive = true
 }
 
@@ -50,4 +50,9 @@ variable "vms-linux" {
 variable "admin_password_linux" {
   type      = string
   sensitive = true
+}
+variable "admin_password_postgresql" {
+  description = "PostgreSQL administrator password"
+  type        = string
+  sensitive   = true
 }

@@ -147,7 +147,6 @@ nat_subnet_associations = {
   }
 }
 
-# NETWORK INTERFACE
 nics = {
   nic01 = {
     name                          = "nic-nextops-dev-01"
