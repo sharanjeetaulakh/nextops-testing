@@ -4,3 +4,5 @@ variable "rgs" {
 variable "pgsql" {
   type = any
 }
+variable "vnets" {}
+variable "subnets" {}
