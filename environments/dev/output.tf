@@ -1,15 +1,11 @@
-output "linux_vm_ids" {
-  value = module.linux_vm.linux_vm_ids
+output "linux_vm_id" {
+  value = module.linux_vm.linux_vm_id
 }
 
-output "linux_vm_names" {
-  value = module.linux_vm.linux_vm_names
+output "linux_vm_private_ip" {
+  value = module.linux_vm.linux_vm_private_ip
 }
 
-output "linux_vm_private_ips" {
-  value = module.linux_vm.linux_vm_private_ips
-}
-
-output "linux_vm_public_ips" {
-  value = module.linux_vm.linux_vm_public_ips
+output "linux_vm_public_ip" {
+  value = module.linux_vm.linux_vm_public_ip
 }
