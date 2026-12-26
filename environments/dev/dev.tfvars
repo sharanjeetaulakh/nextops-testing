@@ -1,32 +1,47 @@
+
+# ==========================================
+# RESOURCE GROUP
+# ==========================================
+
 rgs = {
   dev = {
     name     = "rg-nextops-dev-001"
-    location = "Canada Central"
+    location = "Central India"
   }
 }
+
+# ==========================================
+# POSTGRESQL FLEXIBLE SERVER
+# ==========================================
 
 pgsql = {
   pgsql01 = {
     name                          = "nextops-psqlflexibleserver"
     resource_group_name           = "rg-nextops-dev-001"
-    location                      = "Canada Central"
+    location                      = "Central India"
     version                       = "12"
-    public_network_access_enabled = "false"
-    administrator_login           = "psqladmin"
-    administrator_password        = "H@llo12345"
-    zone                          = "1"
-    storage_mb                    = "32768"
-    storage_tier                  = "P4"
-    sku_name                      = "B_Standard_B8ms"
-    firewall_rule_name            = "AllowAzureServices"
-    extension_configuration_name  = "azure.extensions"
-    extensions                    = "PGCRYPTO"
+
+    public_network_access_enabled = true
+
+    administrator_login = "psqladmin"
+
+    zone         = "1"
+    storage_mb   = 32768
+    storage_tier = "P4"
+    sku_name     = "B_Standard_B8ms"
+
+    firewall_rule_name           = "AllowAzureServices"
+    extension_configuration_name = "azure.extensions"
+    extensions                   = "PGCRYPTO"
   }
 }
 
+admin_password_postgresql = "devops@12345"
 
-
+# ==========================================
 # VIRTUAL NETWORK
+# ==========================================
+
 vnets = {
   vnet01 = {
     name                = "vnet-nextops-dev-01"
@@ -36,7 +51,10 @@ vnets = {
   }
 }
 
+# ==========================================
 # SUBNETS
+# ==========================================
+
 subnets = {
   subnet01 = {
     name                 = "snet-web-dev-01"
@@ -60,7 +78,10 @@ subnets = {
   }
 }
 
+# ==========================================
 # NETWORK SECURITY GROUPS
+# ==========================================
+
 nsgs = {
   nsg01 = {
     name                = "nsg-web-dev-01"
@@ -75,7 +96,10 @@ nsgs = {
   }
 }
 
+# ==========================================
 # PUBLIC IP ADDRESSES
+# ==========================================
+
 public_ips = {
   pip01 = {
     name                = "pip-nextops-dev-01"
@@ -94,7 +118,10 @@ public_ips = {
   }
 }
 
+# ==========================================
 # NAT GATEWAY
+# ==========================================
+
 nat_gateways = {
   nat01 = {
     name                = "nat-nextops-dev-01"
@@ -104,7 +131,10 @@ nat_gateways = {
   }
 }
 
+# ==========================================
 # NSG ASSOCIATIONS
+# ==========================================
+
 nsg_associations = {
   association01 = {
     subnet_name          = "snet-web-dev-01"
@@ -121,7 +151,10 @@ nsg_associations = {
   }
 }
 
+# ==========================================
 # NAT PUBLIC IP ASSOCIATION
+# ==========================================
+
 nat_public_ip_associations = {
   association01 = {
     nat_gateway_name    = "nat-nextops-dev-01"
@@ -130,7 +163,10 @@ nat_public_ip_associations = {
   }
 }
 
+# ==========================================
 # NAT SUBNET ASSOCIATIONS
+# ==========================================
+
 nat_subnet_associations = {
   association01 = {
     subnet_name          = "snet-web-dev-01"
@@ -147,11 +183,16 @@ nat_subnet_associations = {
   }
 }
 
+# ==========================================
+# NETWORK INTERFACE
+# ==========================================
+
 nics = {
   nic01 = {
     name                          = "nic-nextops-dev-01"
     location                      = "Central India"
     resource_group_name           = "rg-nextops-dev-001"
+
     ip_configuration_name         = "internal"
     private_ip_address_allocation = "Dynamic"
 
@@ -162,17 +203,20 @@ nics = {
   }
 }
 
+# ==========================================
 # LINUX VIRTUAL MACHINE
-vms-linux = {
+# ==========================================
+
+vms_linux = {
   vm01 = {
     name                = "vm-nextops-dev-01"
     resource_group_name = "rg-nextops-dev-001"
     location            = "Central India"
-    size                = "Standard_D2s_v5"
+
+    size = "Standard_D2s_v5"
 
     admin_username = "azureadmin"
-
-    nic_name = "nic-nextops-dev-01"
+    nic_name       = "nic-nextops-dev-01"
 
     caching              = "ReadWrite"
     storage_account_type = "Standard_LRS"
@@ -184,5 +228,8 @@ vms-linux = {
   }
 }
 
+# ==========================================
 # VM ADMIN PASSWORD
-admin_password_linux = "devops@12345"
+# ==========================================
+
+admin_password_linux = "h@llo12345"
