@@ -154,8 +154,9 @@ vms_linux = {
     name                = "vm-nextops-dev-01"
     resource_group_name = "rg-nextops-dev-01"
     location            = "Canada Central"
-    size                = "Standard_B2s"
+size = "Standard_B2s_v2"
     admin_username      = "azureadmin"
+    nic_name            = "nic-nextops-dev-01"
 
     os_disk = {
       caching              = "ReadWrite"
