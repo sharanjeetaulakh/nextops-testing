@@ -1,1 +1,0 @@
-variable "nsg_associations" {}
