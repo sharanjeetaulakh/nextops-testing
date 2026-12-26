@@ -23,3 +23,36 @@ pgsql = {
 extensions                   = "PGCRYPTO"
   }
 }
+
+vnets = {
+  vnet01 = {
+    name                = "vnet-nextops-dev-01"
+    location            = "Central India"
+    resource_group_name = "rg-nextops-dev-001"
+    address_space       = ["10.0.0.0/16"]
+  }
+}
+
+# SUBNETS
+subnets = {
+  subnet01 = {
+    name                 = "snet-web-dev-01"
+    resource_group_name  = "rg-nextops-dev-001"
+    virtual_network_name = "vnet-nextops-dev-01"
+    address_prefixes     = ["10.0.1.0/24"]
+  }
+
+  subnet02 = {
+    name                 = "snet-app-dev-01"
+    resource_group_name  = "rg-nextops-dev-001"
+    virtual_network_name = "vnet-nextops-dev-01"
+    address_prefixes     = ["10.0.2.0/24"]
+  }
+
+  subnet03 = {
+    name                 = "snet-db-dev-01"
+    resource_group_name  = "rg-nextops-dev-001"
+    virtual_network_name = "vnet-nextops-dev-01"
+    address_prefixes     = ["10.0.3.0/24"]
+  }
+}
