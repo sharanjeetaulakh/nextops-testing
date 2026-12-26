@@ -16,10 +16,10 @@ rgs = {
 
 pgsql = {
   pgsql01 = {
-    name                          = "nextops-psqlflexibleserver"
-    resource_group_name           = "rg-nextops-dev-001"
-    location                      = "Central India"
-    version                       = "12"
+    name                = "nextops-psqlflexibleserver"
+    resource_group_name = "rg-nextops-dev-001"
+    location            = "Central India"
+    version             = "12"
 
     public_network_access_enabled = true
 
@@ -189,9 +189,9 @@ nat_subnet_associations = {
 
 nics = {
   nic01 = {
-    name                          = "nic-nextops-dev-01"
-    location                      = "Central India"
-    resource_group_name           = "rg-nextops-dev-001"
+    name                = "nic-nextops-dev-01"
+    location            = "Central India"
+    resource_group_name = "rg-nextops-dev-001"
 
     ip_configuration_name         = "internal"
     private_ip_address_allocation = "Dynamic"

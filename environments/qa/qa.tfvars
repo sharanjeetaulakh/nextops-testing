@@ -17,9 +17,9 @@ pgsql = {
     zone                          = "1"
     storage_mb                    = "32768"
     storage_tier                  = "P4"
-   sku_name = "B_Standard_B8ms"
-       firewall_rule_name = "AllowAzureServices"
-       extension_configuration_name = "azure.extensions"
-extensions                   = "PGCRYPTO"
+    sku_name                      = "B_Standard_B8ms"
+    firewall_rule_name            = "AllowAzureServices"
+    extension_configuration_name  = "azure.extensions"
+    extensions                    = "PGCRYPTO"
   }
 }
