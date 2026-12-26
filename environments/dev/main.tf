@@ -87,8 +87,7 @@ module "nic" {
 module "linux_vm" {
   depends_on = [module.nic]
 
-  source = "git::https://github.com/sharanjeetaulakh/terraform-azure-linux-vm.git?ref=main"
-
+source = "git::https://github.com/sharanjeetaulakh/terraform-azure-linux-vm.git//modules?ref=main"
   vms_linux            = var.vms_linux
   admin_password_linux = var.admin_password_linux
 }
