@@ -7,6 +7,14 @@ module "postgresql" {
   source     = "git::https://github.com/sharanjeetaulakh/terraform-azure-postgresql-flexible-server.git//modules/azurerm_postgresql?ref=main"
   pgsql      = var.pgsql
 }
+module "storage" {
+  source = "git::https://github.com/sharanjeetaulakh/terraform-azure-storage.git?ref=main"
+  storage_accounts = var.storage_accounts
+  containers       = var.containers
+  blobs            = var.blobs
+}
+
+
 module "serviceplan" {
   source = "git::https://github.com/sharanjeetaulakh/terraform-azure-app-service-plan.git//modules/azurerm_plan_services?ref=main"
 

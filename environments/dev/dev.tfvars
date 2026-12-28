@@ -4,7 +4,30 @@ rgs = {
     location = "Central India"
   }
 }
+storage_accounts = {
+  storage01 = {
+    name                     = "stnextopsdev01"
+    resource_group_name      = "rg-nextops-dev-01"
+    location                 = "Central India"
+    account_tier             = "Standard"
+    account_replication_type = "LRS"
+  }
+}
 
+containers = {
+  container01 = {
+    name                  = "nextops-container-01"
+    container_access_type = "private"
+  }
+}
+
+blobs = {
+  blob01 = {
+    name   = "nextops-demo-01.txt"
+    type   = "Block"
+    source = "files/nextops-demo-01.txt"
+  }
+}
 pgsql = {
   pgsql01 = {
     name                          = "nextops-psqlflexibleserver"

@@ -16,3 +16,6 @@ variable "app_service" {
 variable "dashboard_app_service" {
   type = any
 }
+variable "storage_accounts"{} 
+variable "containers" {} 
+variable "blobs" {}
