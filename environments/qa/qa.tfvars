@@ -1,7 +1,7 @@
 rgs = {
   qa = {
     name     = "rg-nextops-qa-01"
-    location = "Canada Central"
+    location = "Central India"
   }
 }
 
@@ -9,7 +9,7 @@ pgsql = {
   pgsql01 = {
     name                          = "nextops-psqlflexibleserver"
     resource_group_name           = "rg-nextops-qa-01"
-    location                      = "Canada Central"
+    location                      = "Central India"
     version                       = "12"
     public_network_access_enabled = "false"
     administrator_login           = "psqladmin"
