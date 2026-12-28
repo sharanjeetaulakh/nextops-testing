@@ -131,9 +131,7 @@ Terraform is used to manage infrastructure lifecycle operations:
 
 ---
 
-<p align="center">
-
-  <b>Designed and managed with Terraform on Microsoft Azure</b>
+<p align="center"><b>Designed and managed with Terraform on Microsoft Azure</b>
   <br/>
   <a href="https://github.com/sharanjeetaulakh">Sharanjeet Kaur</a>
 </p>
