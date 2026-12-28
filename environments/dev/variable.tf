@@ -1,6 +1,19 @@
 variable "rgs" {
   type = any
 }
+
+variable "storage_accounts" {
+  type = any
+}
+
+variable "containers" {
+  type = any
+}
+variable "blobs" {
+  type = any
+}
+
+
 variable "pgsql" {
   type = any
 }
@@ -16,6 +29,4 @@ variable "app_service" {
 variable "dashboard_app_service" {
   type = any
 }
-variable "storage_accounts"{} 
-variable "containers" {} 
-variable "blobs" {}
+

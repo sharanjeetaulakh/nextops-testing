@@ -17,15 +17,17 @@ storage_accounts = {
 containers = {
   container01 = {
     name                  = "nextops-container-01"
+    storage_key           = "storage01"
     container_access_type = "private"
   }
 }
 
 blobs = {
   blob01 = {
-    name   = "nextops-demo-01.txt"
-    type   = "Block"
-    source = "files/nextops-demo-01.txt"
+    name          = "nextops-demo-01.txt"
+    container_key = "container01"
+    type          = "Block"
+    source        = "files/nextops-demo-01.txt"
   }
 }
 pgsql = {
