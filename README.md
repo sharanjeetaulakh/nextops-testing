@@ -2,10 +2,6 @@
 # NextOps – Azure Infrastructure
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:0f172a,50:1d4ed8,100:06b6d4&text=NextOps%20Infrastructure&fontColor=ffffff&fontSize=38&animation=fadeIn&fontAlignY=55&desc=Terraform%20%7C%20Microsoft%20Azure%20%7C%20Infrastructure%20Automation&descAlignY=75&descSize=14" width="100%" />
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/Terraform-IaC-7B42BC?logo=terraform&logoColor=white" />
   <img src="https://img.shields.io/badge/Microsoft-Azure-0078D4?logo=microsoftazure&logoColor=white" />
   <img src="https://img.shields.io/badge/Environment-Dev%20%7C%20QA-2EA44F" />
@@ -136,7 +132,7 @@ Terraform is used to manage infrastructure lifecycle operations:
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0f172a,100:1d4ed8&section=footer" width="100%" />
+
   <b>Designed and managed with Terraform on Microsoft Azure</b>
   <br/>
   <a href="https://github.com/sharanjeetaulakh">Sharanjeet Kaur</a>
