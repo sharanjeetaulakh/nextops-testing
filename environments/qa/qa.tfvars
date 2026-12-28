@@ -24,152 +24,52 @@ pgsql = {
   }
 }
 
-vnets = {
-  vnet01 = {
-    name                = "vnet-nextops-qa-01"
-    location            = "Canada Central"
+plan_services = {
+  plan01 = {
+    name                = "plan-nextops-qa-01"
     resource_group_name = "rg-nextops-qa-01"
-    address_space       = ["10.0.0.0/16"]
+    location            = "Central India"
+    os_type             = "Linux"
+    sku_name            = "B1"
   }
+
+
 }
-
-# SUBNETS
-subnets = {
-  subnet01 = {
-    name                 = "snet-web-qa-01"
-    resource_group_name  = "rg-nextops-qa-01"
-    virtual_network_name = "vnet-nextops-qa-01"
-    address_prefixes     = ["10.0.1.0/24"]
-  }
-
-  subnet02 = {
-    name                 = "snet-app-qa-01"
-    resource_group_name  = "rg-nextops-qa-01"
-    virtual_network_name = "vnet-nextops-qa-01"
-    address_prefixes     = ["10.0.2.0/24"]
-  }
-
-  subnet03 = {
-    name                 = "snet-db-qa-01"
-    resource_group_name  = "rg-nextops-qa-01"
-    virtual_network_name = "vnet-nextops-qa-01"
-    address_prefixes     = ["10.0.3.0/24"]
-  }
-}
-
-nsgs = {
-  nsg01 = {
-    name                = "nsg-web-qa-01"
-    location            = "Canada Central"
+# Python API
+app_service = {
+  backend01 = {
+    name                = "query-app-qa-01"
     resource_group_name = "rg-nextops-qa-01"
-  }
+    location            = "Central India"
 
-  nsg02 = {
-    name                = "nsg-app-qa-01"
-    location            = "Canada Central"
-    resource_group_name = "rg-nextops-qa-01"
-  }
-}
-nsg-asso = {
-  association01 = {
-    subnet_name          = "snet-web-qa-01"
-    virtual_network_name = "vnet-nextops-qa-01"
-    resource_group_name  = "rg-nextops-qa-01"
-    nsg_name             = "nsg-web-qa-01"
-  }
+    python_version    = "3.12"
+    node_version      = null
+    app_command_line  = null
+    use_32_bit_worker = false
 
-  association02 = {
-    subnet_name          = "snet-app-qa-01"
-    virtual_network_name = "vnet-nextops-qa-01"
-    resource_group_name  = "rg-nextops-qa-01"
-    nsg_name             = "nsg-app-qa-01"
-  }
-}
-# PUBLIC IP ADDRESSES
-
-public_ips = {
-  pip01 = {
-    name                = "pip-nextops-qa-01"
-    location            = "Canada Central"
-    resource_group_name = "rg-nextops-qa-01"
-    allocation_method   = "Static"
-    sku                 = "Standard"
-  }
-
-  pip02 = {
-    name                = "pip-nextops-vm-qa-01"
-    location            = "Canada Central"
-    resource_group_name = "rg-nextops-qa-01"
-    allocation_method   = "Static"
-    sku                 = "Standard"
-  }
-}
-
-# NAT GATEWAY
-nat_gateways = {
-  nat01 = {
-    name                = "nat-nextops-qa-01"
-    location            = "Canada Central"
-    resource_group_name = "rg-nextops-qa-01"
-    sku_name            = "Standard"
-  }
-}
-
-# NAT PUBLIC IP ASSOCIATION
-nat_public_ip_associations = {
-  nat_pip01 = {
-    nat_gateway_name    = "nat-nextops-qa-01"
-    public_ip_name      = "pip-nextops-qa-01"
-    resource_group_name = "rg-nextops-qa-01"
-  }
-}
-
-# NAT SUBNET ASSOCIATION
-nat_subnet_associations = {
-  nat_subnet01 = {
-    subnet_name          = "snet-web-qa-01"
-    virtual_network_name = "vnet-nextops-qa-01"
-    nat_gateway_name     = "nat-nextops-qa-01"
-    resource_group_name  = "rg-nextops-qa-01"
-  }
-}
-
-# NETWORK INTERFACE
-nics = {
-  nic01 = {
-    name                          = "nic-nextops-qa-01"
-    location                      = "Canada Central"
-    resource_group_name           = "rg-nextops-qa-01"
-    ip_configuration_name         = "internal"
-    private_ip_address_allocation = "Dynamic"
-
-    subnet_name          = "snet-app-qa-01"
-    virtual_network_name = "vnet-nextops-qa-01"
-
-    public_ip_name = "pip-nextops-vm-qa-01"
-  }
-}
-vms_linux = {
-  vm01 = {
-    name                = "vm-nextops-qa-01"
-    resource_group_name = "rg-nextops-qa-01"
-    location            = "Canada Central"
-size = "Standard_B2s_v2"
-    admin_username      = "azureadmin"
-    nic_name            = "nic-nextops-qa-01"
-
-    os_disk = {
-      caching              = "ReadWrite"
-      storage_account_type = "Standard_LRS"
-    }
-
-    source_image_reference = {
-      publisher = "Canonical"
-      offer     = "0001-com-ubuntu-server-jammy"
-      sku       = "22_04-lts"
-      version   = "latest"
+    app_settings = {
+      WEBSITE_RUN_FROM_PACKAGE = "1"
+      APP_ENVIRONMENT          = "qa"
     }
   }
 }
 
-admin_password_linux = "qaops@12345"
+# Node.js Dashboard
+dashboard_app_service = {
+  dashboard01 = {
+    name                = "dashboard-nextops-qa-01"
+    resource_group_name = "rg-nextops-qa-01"
+    location            = "Central India"
+
+    python_version    = null
+    node_version      = "24-lts"
+    app_command_line  = "npm start"
+    use_32_bit_worker = false
+
+    app_settings = {
+      WEBSITE_NODE_DEFAULT_VERSION   = "~24"
+      SCM_DO_BUILD_DURING_DEPLOYMENT = "true"
+      APP_ENVIRONMENT                = "qa"
+    }
+  }
+}

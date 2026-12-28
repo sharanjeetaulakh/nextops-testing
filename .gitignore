@@ -1,0 +1,32 @@
+# Terraform directories
+**/.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Terraform backup files
+*.backup
+*.bak
+
+# Terraform lock file
+.terraform.lock.hcl
+
+# Terraform plan files
+*.tfplan
+*.plan
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Sensitive files
+*.tfvars
+*.tfvars.json
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
