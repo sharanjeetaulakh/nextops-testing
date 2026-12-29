@@ -13,9 +13,9 @@
   <a href="https://www.google.com/search?q=Infrastructure+Automation" target="_blank">
     <img src="https://img.shields.io/badge/Infrastructure-Automation-0A66C2" />
   </a>
-  <a href="https://www.google.com/search?q=README+Version+1.1.0" target="_blank">
-    <img src="https://img.shields.io/badge/README-v1.1.0-blue" />
-  </a>
+  <a href="https://github.com/sharanjeetaulakh/YOUR-REPOSITORY-NAME#readme" target="_blank">
+  <img src="https://img.shields.io/badge/README-v1.1.0-blue" />
+</a>
 </p>
 ## Overview
 
