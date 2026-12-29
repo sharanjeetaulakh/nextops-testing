@@ -2,16 +2,16 @@ variable "rgs" {
   type = any
 }
 
-variable "storage_accounts" {
-  type = any
-}
+# variable "storage_accounts" {
+#   type = any
+# }
 
-variable "containers" {
-  type = any
-}
-variable "blobs" {
-  type = any
-}
+# variable "containers" {
+#   type = any
+# }
+# variable "blobs" {
+#   type = any
+# }
 
 
 variable "pgsql" {

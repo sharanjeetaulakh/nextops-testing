@@ -62,12 +62,12 @@ dashboard_app_service = {
     location            = "Central India"
 
     python_version    = null
-    node_version      = "24-lts"
+    node_version      = "20-lts"
     app_command_line  = "npm start"
     use_32_bit_worker = false
 
     app_settings = {
-      WEBSITE_NODE_DEFAULT_VERSION   = "~24"
+      WEBSITE_NODE_DEFAULT_VERSION   = "~20"
       SCM_DO_BUILD_DURING_DEPLOYMENT = "true"
       APP_ENVIRONMENT                = "qa"
     }

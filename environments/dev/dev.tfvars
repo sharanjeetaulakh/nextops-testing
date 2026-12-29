@@ -4,35 +4,35 @@ rgs = {
     location = "Central India"
   }
 }
-storage_accounts = {
-  storage01 = {
-    name                     = "stnextopsdev01"
-    resource_group_name      = "rg-nextops-dev-01"
-    location                 = "Central India"
-    account_tier             = "Standard"
-    account_replication_type = "LRS"
-  }
-}
+# storage_accounts = {
+#   storage01 = {
+#     name                     = "stnextopsdev01"
+#     resource_group_name      = "rg-nextops-dev-01"
+#     location                 = "Central India"
+#     account_tier             = "Standard"
+#     account_replication_type = "LRS"
+#   }
+# }
 
-containers = {
-  container01 = {
-    name                  = "nextops-container-01"
-    storage_key           = "storage01"
-    container_access_type = "private"
-  }
-}
+# containers = {
+#   container01 = {
+#     name                  = "nextops-container-01"
+#     storage_key           = "storage01"
+#     container_access_type = "private"
+#   }
+# }
 
-blobs = {
-  blob01 = {
-    name          = "nextops-demo-01.txt"
-    container_key = "container01"
-    type          = "Block"
-    source        = "files/nextops-demo-01.txt"
-  }
-}
+# blobs = {
+#   blob01 = {
+#     name          = "nextops-demo-01.txt"
+#     container_key = "container01"
+#     type          = "Block"
+#     source        = "files/nextops-demo-01.txt"
+#   }
+# }
 pgsql = {
   pgsql01 = {
-    name                          = "nextops-psqlflexibleserver"
+    name                          = "nextops-psqlflexible-server"
     resource_group_name           = "rg-nextops-dev-01"
     location                      = "Central India"
     version                       = "12"

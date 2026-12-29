@@ -3,15 +3,15 @@ module "rg" {
 
   rgs = var.rgs
 }
-module "storage" {
-  source = "git::https://github.com/sharanjeetaulakh/terraform-azure-storage.git//modules/azure_storage?ref=main"
+# module "storage" {
+#   source = "git::https://github.com/sharanjeetaulakh/terraform-azure-storage.git//modules/azure_storage?ref=main"
 
-  depends_on = [module.rg]
+#   depends_on = [module.rg]
 
-  storage_accounts = var.storage_accounts
-  containers       = var.containers
-  blobs            = var.blobs
-}
+#   storage_accounts = var.storage_accounts
+#   containers       = var.containers
+#   blobs            = var.blobs
+# }
 
 module "postgresql" {
   source = "git::https://github.com/sharanjeetaulakh/terraform-azure-postgresql-flexible-server.git//modules/azurerm_postgresql?ref=main"
