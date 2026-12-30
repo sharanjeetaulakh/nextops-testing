@@ -1,13 +1,11 @@
 # NextOps – Azure Infrastructure
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Terraform-IaC-7B42BC?logo=terraform&logoColor=white](https://img.shields.io/badge/Terraform-IaC-7B42BC?logo=terraform\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Microsoft-Azure-0078D4?logo=microsoftazure&logoColor=white](https://img.shields.io/badge/Microsoft-Azure-0078D4?logo=microsoftazure\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Environment-Dev%20%7C%20QA-2EA44F](https://img.shields.io/badge/Environment-Dev%20%7C%20QA-2EA44F)" />
-&#x20; \<img src="[https://img.shields.io/badge/Infrastructure-Automation-0A66C2](https://img.shields.io/badge/Infrastructure-Automation-0A66C2)" />
-&#x20; \<img src="[https://img.shields.io/badge/README-v1.2.0-blue](https://img.shields.io/badge/README-v1.2.0-blue)" />
-\</p>
-
+<p align="center">
+  <img src="https://img.shields.io/badge/Terraform-IaC-7B42BC?logo=terraform&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft-Azure-0078D4?logo=microsoftazure&logoColor=white" />
+  <img src="https://img.shields.io/badge/Environment-Dev%20%7C%20QA-2EA44F" />
+  <img src="https://img.shields.io/badge/Infrastructure-Automation-0A66C2" />
+  <img src="https://img.shields.io/badge/README-v1.1.0-blue" />
+</p>
 ## Overview
 
 NextOps is an Azure Infrastructure as Code (IaC) project built using Terraform. It provisions and manages reusable infrastructure components across Development (Dev) and Quality Assurance (QA) environments.
