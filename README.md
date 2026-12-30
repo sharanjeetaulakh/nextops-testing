@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/Infrastructure-Automation-0A66C2" />
   <img src="https://img.shields.io/badge/README-v1.1.0-blue" />
 </p>
-## Overview
+
 
 NextOps is an Azure Infrastructure as Code (IaC) project built using Terraform. It provisions and manages reusable infrastructure components across Development (Dev) and Quality Assurance (QA) environments.
 
